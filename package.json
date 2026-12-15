@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "tailwindcss -i ./styles/site.css -o ./styles/storefront.css",
+    "build:vercel": "npm run build && node scripts/build-vercel.mjs",
     "dev": "tailwindcss -i ./styles/site.css -o ./styles/storefront.css --watch"
   },
   "devDependencies": {
