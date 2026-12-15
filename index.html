@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en" data-type="product">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Lit Window Store’s ready-made sizes and bespoke tailoring for women and children.">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="page-type" content="product">
+  <meta name="site-kind" content="other">
+  <meta property="og:site_name" content="Lit Window Store">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lit Window Store | Occasionwear &amp; Custom Tailoring">
+  <meta property="og:description" content="Ready-made sizes and custom tailoring for women, girls and boys under 10.">
+  <title>Lit Window Store | Occasionwear &amp; Custom Tailoring</title>
+  <link rel="icon" href="assets/brand/favicon.png" type="image/png">
+  <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/storefront.css">
+  <script>document.documentElement.classList.add('m-enter');</script>
+  <script src="storefront.js" defer></script>
+</head>
+<body class="m-0 bg-paper text-ink antialiased" id="top">
+  <svg class="hidden" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.8"/><path d="m15 15 4.3 4.3"/></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 7.5h14l1.4 13H3.6L5 7.5Z"/><path d="M9 9V6a3 3 0 1 1 6 0v3"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><path d="M17.1 6.9h.01" stroke-width="2.3"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </svg>
+
+  <header class="site-header nav bg-white">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="header-top mx-auto grid items-center">
+      <a class="social-link inline-flex items-center gap-2.5" href="https://www.instagram.com/litwindowstore/" aria-label="Lit Window Store on Instagram">
+        <svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg><span>@litwindowstore</span>
+      </a>
+      <button class="icon-button mobile-menu-button" type="button" data-mobile-menu aria-label="Open navigation" aria-controls="mobile-navigation" aria-expanded="false" aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+      </button>
+      <a class="brand grid place-items-center" href="#top" aria-label="Lit Window Store home">
+        <img class="brand-mark" src="assets/brand/lit-window-logo-forest.png" alt="" width="950" height="407">
+      </a>
+      <div class="header-actions flex items-center justify-end">
+        <button class="icon-button" type="button" data-panel="search" aria-label="Search" aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+        </button>
+        <button class="icon-button" type="button" data-panel="bag" aria-label="Shopping bag" aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true"><use href="#icon-bag"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <ul class="m-0 flex list-none justify-center p-0">
+        <li><a class="nav-link" href="#top" aria-current="page">Home</a></li>
+        <li class="nav-group" data-disclosure>
+          <button class="nav-link" type="button" aria-expanded="false" aria-controls="women-menu">Women <svg class="icon nav-chevron" aria-hidden="true"><use href="#icon-chevron"/></svg></button>
+          <ul class="nav-popover m-0 list-none" id="women-menu" inert>
+            <li><button type="button" data-panel="women">Shop women’s wear</button></li>
+            <li><button type="button" data-panel="women-custom">Custom tailoring for women</button></li>
+          </ul>
+        </li>
+        <li class="nav-group" data-disclosure>
+          <button class="nav-link" type="button" aria-expanded="false" aria-controls="kids-menu">Kids <svg class="icon nav-chevron" aria-hidden="true"><use href="#icon-chevron"/></svg></button>
+          <ul class="nav-popover m-0 list-none" id="kids-menu" inert>
+            <li><button type="button" data-panel="girls">Girls</button></li>
+            <li><button type="button" data-panel="boys">Boys under 10</button></li>
+            <li><button type="button" data-panel="kids-custom">Custom tailoring for kids</button></li>
+          </ul>
+        </li>
+        <li><button class="nav-link" type="button" data-panel="collection" aria-haspopup="dialog">Collections</button></li>
+        <li><button class="nav-link" type="button" data-panel="custom" aria-haspopup="dialog">Custom tailoring</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <h1 class="sr-only">Lit Window Store occasionwear and bespoke tailoring</h1>
+    <section class="hero" aria-label="Featured collections" aria-roledescription="carousel" data-carousel>
+      <div class="hero-controls" data-carousel-controls hidden>
+        <div class="hero-indicators flex" role="group" aria-label="Choose slide" aria-describedby="hero-slide-help">
+          <p class="sr-only" id="hero-slide-help">Choose a slide to stop automatic rotation.</p>
+          <button class="hero-indicator" type="button" aria-label="Show Merry &amp; Muse" aria-controls="hero-merry-muse" aria-pressed="true" data-carousel-to="0"><span class="hero-indicator-fill" aria-hidden="true"></span></button>
+          <button class="hero-indicator" type="button" aria-label="Show bespoke tailoring" aria-controls="hero-bespoke" aria-pressed="false" data-carousel-to="1"><span class="hero-indicator-fill" aria-hidden="true"></span></button>
+        </div>
+      </div>
+      <p class="sr-only" data-carousel-status role="status"></p>
+
+      <div class="hero-slide is-current" id="hero-merry-muse" role="group" aria-roledescription="slide" aria-label="1 of 2, Merry &amp; Muse" data-carousel-slide>
+        <div class="hero-photos absolute inset-0 grid" aria-hidden="true">
+          <img class="hero-photo hero-photo-side" src="assets/storefront/merry-muse-pink.webp" alt="" width="640" height="853" loading="lazy">
+          <img class="hero-photo hero-photo-main" src="assets/storefront/merry-muse-women.webp" alt="" width="1088" height="1344" fetchpriority="high">
+          <img class="hero-photo hero-photo-side" src="assets/storefront/merry-muse-girls.webp" alt="" width="1120" height="1493" loading="lazy">
+        </div>
+        <div class="hero-copy flex flex-col items-center justify-center text-center">
+          <h2 class="hero-title m-0 font-display font-normal">Occasionwear, made personal.</h2>
+          <p class="hero-description m-0">The Merry &amp; Muse collection</p>
+          <div class="hero-actions flex flex-wrap justify-center">
+            <button class="hero-button" type="button" data-panel="collection" aria-haspopup="dialog">Shop Merry &amp; Muse</button>
+            <button class="hero-button" type="button" data-panel="custom" aria-haspopup="dialog">Request Customisation</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide hero-slide-bespoke" id="hero-bespoke" role="group" aria-roledescription="slide" aria-label="2 of 2, bespoke tailoring" data-carousel-slide aria-hidden="true" inert>
+        <div class="hero-photos absolute inset-0 grid" aria-hidden="true">
+          <img class="hero-photo hero-photo-side" src="assets/storefront/bespoke-embroidery.webp" alt="" width="760" height="1072" loading="lazy">
+          <img class="hero-photo hero-photo-main" src="assets/storefront/bespoke-bodice.webp" alt="" width="1000" height="1408" fetchpriority="low">
+          <img class="hero-photo hero-photo-side" src="assets/storefront/bespoke-sleeve.webp" alt="" width="760" height="1354" loading="lazy">
+        </div>
+        <div class="hero-copy flex flex-col items-center justify-center text-center">
+          <h2 class="hero-title m-0 font-display font-normal">Tailored to your occasion.</h2>
+          <p class="hero-description m-0">Bespoke tailoring for women, girls and boys under 10.</p>
+          <div class="hero-actions flex flex-wrap justify-center">
+            <button class="hero-button" type="button" data-panel="custom" aria-haspopup="dialog">Request Customisation</button>
+            <button class="hero-button" type="button" data-panel="collection" aria-haspopup="dialog">Explore the Collection</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-collection" id="featured-collection" aria-labelledby="featured-title">
+      <div class="featured-inner mx-auto">
+        <header class="featured-header text-center">
+          <h2 class="featured-title m-0 font-display font-normal" id="featured-title">Featured Collection</h2>
+          <button class="featured-all" type="button" data-panel="collection" aria-haspopup="dialog" aria-label="View all of the Merry &amp; Muse collection">View All</button>
+        </header>
+
+        <ul class="featured-grid m-0 grid list-none p-0">
+          <li class="featured-product" data-product="rose-occasion-dress">
+            <button class="featured-product-button" type="button" data-panel="rose-occasion-dress" aria-haspopup="dialog" aria-label="Quick view: Rose Occasion Dress">
+              <span class="featured-product-media">
+                <img class="featured-photo" src="assets/storefront/merry-muse-women.webp" alt="Rose dress with a red neckline" width="1088" height="1344" loading="lazy">
+                <span class="featured-quick-view" aria-hidden="true">Quick View</span>
+              </span>
+              <span class="featured-product-name">Rose Occasion Dress</span>
+              <span class="product-price" data-price-for="rose-occasion-dress"></span>
+            </button>
+          </li>
+          <li class="featured-product" data-product="striped-georgette-dress">
+            <button class="featured-product-button" type="button" data-panel="striped-georgette-dress" aria-haspopup="dialog" aria-label="Quick view: Striped Georgette Dress">
+              <span class="featured-product-media">
+                <img class="featured-photo" src="assets/storefront/merry-muse-georgette.webp" alt="Red and cream striped georgette dress" width="820" height="1238" loading="lazy">
+                <img class="featured-photo featured-photo-secondary" src="assets/storefront/merry-muse-georgette-detail.webp" alt="Side view of the striped georgette dress and its draped sleeve" width="820" height="1093" loading="lazy" aria-hidden="true">
+                <span class="featured-quick-view" aria-hidden="true">Quick View</span>
+              </span>
+              <span class="featured-product-name">Striped Georgette Dress</span>
+              <span class="product-price" data-price-for="striped-georgette-dress"></span>
+            </button>
+          </li>
+          <li class="featured-product" data-product="green-bow-dress">
+            <button class="featured-product-button" type="button" data-panel="green-bow-dress" aria-haspopup="dialog" aria-label="Quick view: Green Bow Dress">
+              <span class="featured-product-media">
+                <img class="featured-photo" src="assets/storefront/merry-muse-girls.webp" alt="Green occasion dress with a bow at the front" width="1120" height="1493" loading="lazy">
+                <span class="featured-quick-view" aria-hidden="true">Quick View</span>
+              </span>
+              <span class="featured-product-name">Green Bow Dress</span>
+              <span class="product-price" data-price-for="green-bow-dress"></span>
+            </button>
+          </li>
+          <li class="featured-product" data-product="gingham-party-dress">
+            <button class="featured-product-button" type="button" data-panel="gingham-party-dress" aria-haspopup="dialog" aria-label="Quick view: Gingham Party Dress">
+              <span class="featured-product-media">
+                <img class="featured-photo" src="assets/storefront/merry-muse-pink.webp" alt="Red and white gingham party dress" width="640" height="853" loading="lazy">
+                <img class="featured-photo featured-photo-secondary" src="assets/storefront/merry-muse-gingham-detail.webp" alt="Close-up of the red and white gingham fabric" width="820" height="1093" loading="lazy" aria-hidden="true">
+                <span class="featured-quick-view" aria-hidden="true">Quick View</span>
+              </span>
+              <span class="featured-product-name">Gingham Party Dress</span>
+              <span class="product-price" data-price-for="gingham-party-dress"></span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="ladies-collection mx-auto grid" id="explore-ladies-wear" aria-labelledby="ladies-title">
+      <div class="photo-promo ladies-promo">
+        <img class="photo-promo-image" src="assets/storefront/ladies-blue-dress.webp" alt="Woman wearing a light blue embroidered dress with puff sleeves" width="1050" height="1313" loading="lazy">
+        <div class="photo-promo-content text-center">
+          <h2 class="photo-promo-title m-0 font-display font-normal" id="ladies-title">Explore Ladies’ Wear</h2>
+          <p class="photo-promo-copy">Dresses for everyday plans and special occasions.</p>
+          <button class="hero-button" type="button" data-panel="women" aria-haspopup="dialog">Shop Ladies’ Wear</button>
+        </div>
+      </div>
+
+      <div class="photo-promo ladies-promo">
+        <img class="photo-promo-image ladies-photo-olive" src="assets/storefront/ladies-grace-in-olive.webp" alt="Woman wearing Grace in Olive, an embroidered olive dress" width="1050" height="1313" loading="lazy">
+        <div class="photo-promo-content text-center">
+          <h3 class="photo-promo-title m-0 font-display font-normal">Bespoke Tailoring</h3>
+          <p class="photo-promo-copy">Choose the fabric, details and fit with our boutique.</p>
+          <button class="hero-button" type="button" data-panel="women-custom" aria-haspopup="dialog">Request Customisation</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-collections" id="collections" aria-labelledby="collections-title">
+      <div class="collections-inner mx-auto">
+        <h2 class="featured-title collections-title m-0 text-center font-display font-normal" id="collections-title">Collections</h2>
+        <ul class="collections-grid m-0 grid list-none p-0">
+          <li class="photo-promo collection-card">
+            <img class="photo-promo-image" src="assets/storefront/collection-women.webp" alt="" width="900" height="1123" loading="lazy">
+            <div class="photo-promo-content text-center">
+              <h3 class="photo-promo-title m-0 font-display font-normal">Women’s Wear</h3>
+              <p class="photo-promo-copy">Ready-made and custom-fit dresses.</p>
+              <button class="hero-button" type="button" data-panel="women" aria-haspopup="dialog">Shop Women</button>
+            </div>
+          </li>
+          <li class="photo-promo collection-card">
+            <img class="photo-promo-image" src="assets/storefront/collection-kids.webp" alt="" width="900" height="1200" loading="lazy">
+            <div class="photo-promo-content text-center">
+              <h3 class="photo-promo-title m-0 font-display font-normal">Kids’ Wear</h3>
+              <p class="photo-promo-copy">Party dresses and occasionwear.</p>
+              <button class="hero-button" type="button" data-panel="kids" aria-haspopup="dialog">Shop Kids</button>
+            </div>
+          </li>
+          <li class="photo-promo collection-card">
+            <img class="photo-promo-image" src="assets/storefront/collection-boys.webp" alt="" width="900" height="1125" loading="lazy">
+            <div class="photo-promo-content text-center">
+              <h3 class="photo-promo-title m-0 font-display font-normal">Boys’ Wear</h3>
+              <p class="photo-promo-copy">Bespoke outfits for boys under 10.</p>
+              <button class="hero-button" type="button" data-panel="boys" aria-haspopup="dialog">Explore Boys’ Wear</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="ladies-lookbook" id="ladies-wear" aria-labelledby="ladies-lookbook-title">
+      <div class="lookbook-inner grid">
+        <div class="photo-promo lookbook-feature">
+          <img class="photo-promo-image" src="assets/storefront/ladies-lookbook.webp" alt="Woman wearing an ivory one-shoulder dress with a draped waist" width="1100" height="1467" loading="lazy">
+          <div class="photo-promo-content">
+            <h2 class="photo-promo-title m-0 font-display font-normal" id="ladies-lookbook-title">Ladies’ Wear</h2>
+            <p class="photo-promo-copy">Dresses for everyday plans and special occasions.</p>
+            <button class="hero-button" type="button" data-panel="ladies-edit" aria-haspopup="dialog">Shop Ladies’ Wear</button>
+          </div>
+        </div>
+
+        <ul class="lookbook-grid m-0 grid list-none p-0">
+          <li>
+            <button class="featured-product-button lookbook-product-button" type="button" data-panel="ivory-draped-dress" aria-haspopup="dialog" aria-label="Quick view: Ivory Draped Dress">
+              <span class="featured-product-media lookbook-product-media">
+                <img class="featured-photo" src="assets/storefront/ladies-lookbook-ivory-detail.webp" alt="" width="720" height="900" loading="lazy">
+                <img class="featured-photo featured-photo-secondary" src="assets/storefront/ladies-lookbook.webp" alt="" width="1100" height="1467" loading="lazy">
+                <span class="featured-quick-view" aria-hidden="true">Quick View</span>
+              </span>
+              <span class="lookbook-product-caption">
+                <span>
+                  <span class="lookbook-product-name">Ivory Draped Dress</span>
+                  <span class="product-price" data-price-for="ivory-draped-dress"></span>
+                </span>
+                <svg class="icon lookbook-product-icon" aria-hidden="true"><use href="#icon-plus"/></svg>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="featured-product-button lookbook-product-button" type="button" data-panel="colourblock-gingham-dress" aria-haspopup="dialog" aria-label="Quick view: Colourblock Gingham Dress">
+              <span class="featured-product-media lookbook-product-media">
+                <img class="featured-photo" src="assets/storefront/collection-women.webp" alt="" width="900" height="1123" loading="lazy">
+                <span class="featured-quick-view" aria-hidden="true">Quick View</span>
+              </span>
+              <span class="lookbook-product-caption">
+                <span>
+                  <span class="lookbook-product-name">Colourblock Gingham Dress</span>
+                  <span class="product-price" data-price-for="colourblock-gingham-dress"></span>
+                </span>
+                <svg class="icon lookbook-product-icon" aria-hidden="true"><use href="#icon-plus"/></svg>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="featured-product-button lookbook-product-button" type="button" data-panel="grace-in-olive" aria-haspopup="dialog" aria-label="Quick view: Grace in Olive">
+              <span class="featured-product-media lookbook-product-media">
+                <img class="featured-photo" src="assets/storefront/ladies-grace-in-olive.webp" alt="" width="1050" height="1313" loading="lazy">
+                <span class="featured-quick-view" aria-hidden="true">Quick View</span>
+              </span>
+              <span class="lookbook-product-caption">
+                <span>
+                  <span class="lookbook-product-name">Grace in Olive</span>
+                  <span class="product-price" data-price-for="grace-in-olive"></span>
+                </span>
+                <svg class="icon lookbook-product-icon" aria-hidden="true"><use href="#icon-plus"/></svg>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button class="featured-product-button lookbook-product-button" type="button" data-panel="striped-georgette-dress" aria-haspopup="dialog" aria-label="Quick view: Striped Georgette Dress">
+              <span class="featured-product-media lookbook-product-media">
+                <img class="featured-photo" src="assets/storefront/merry-muse-georgette.webp" alt="" width="820" height="1238" loading="lazy">
+                <img class="featured-photo featured-photo-secondary" src="assets/storefront/merry-muse-georgette-detail.webp" alt="" width="820" height="1093" loading="lazy">
+                <span class="featured-quick-view" aria-hidden="true">Quick View</span>
+              </span>
+              <span class="lookbook-product-caption">
+                <span>
+                  <span class="lookbook-product-name">Striped Georgette Dress</span>
+                  <span class="product-price" data-price-for="striped-georgette-dress"></span>
+                </span>
+                <svg class="icon lookbook-product-icon" aria-hidden="true"><use href="#icon-plus"/></svg>
+              </span>
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div class="lookbook-footer text-center">
+        <button class="featured-all" type="button" data-panel="ladies-edit" aria-haspopup="dialog">Shop Ladies’ Wear</button>
+      </div>
+    </section>
+
+    <section class="new-arrivals" id="new-arrivals" aria-labelledby="new-arrivals-title">
+      <div class="arrivals-inner mx-auto">
+        <h2 class="featured-title arrivals-title m-0 text-center font-display font-normal" id="new-arrivals-title">New Arrivals</h2>
+        <ul class="arrivals-grid m-0 grid list-none p-0" id="arrival-products"></ul>
+        <div class="arrivals-controls" data-arrival-controls hidden>
+          <button class="icon-button arrival-previous" type="button" aria-label="Previous arrivals" aria-controls="arrival-products" data-arrival-previous disabled>
+            <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+          </button>
+          <button class="icon-button arrival-next" type="button" aria-label="Next arrivals" aria-controls="arrival-products" data-arrival-next>
+            <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="photo-promo tailoring-promo" id="personalised-tailoring" aria-labelledby="tailoring-title">
+      <img class="photo-promo-image" src="assets/storefront/bespoke-sleeve.webp" alt="Close-up of floral embroidery and beadwork on a tailored garment" width="760" height="1354" loading="lazy">
+      <div class="photo-promo-content text-center">
+        <p class="tailoring-kicker">Made for you by Knatchbull</p>
+        <h2 class="photo-promo-title m-0 font-display font-normal" id="tailoring-title">Where Your Vision Becomes Reality</h2>
+        <p class="photo-promo-copy">Welcome to the pinnacle of bespoke, made-to-measure women's tailoring on Savile Row. At Knatchbull, we offer an unparalleled tailoring experience that transforms your wildest sartorial dreams into exquisite reality.</p>
+        <button class="hero-button" type="button" data-panel="appointment" aria-haspopup="dialog">Request an Appointment</button>
+      </div>
+    </section>
+
+    <section class="store-moments" id="moments" aria-labelledby="moments-title">
+      <header class="moments-header text-center">
+        <h2 class="featured-title moments-title m-0 font-display font-normal" id="moments-title">Lit Window Moments</h2>
+        <p class="moments-intro">Dressed for celebrations, big and small.</p>
+      </header>
+      <ul class="moments-strip grid list-none p-0" tabindex="0" aria-label="Celebration and occasionwear photos">
+        <li><img src="assets/storefront/moments-green-trim.webp" alt="Woman in a white outfit with green trim in a garden" width="768" height="1024" loading="lazy"></li>
+        <li><img src="assets/storefront/moments-pink-portrait.webp" alt="Woman in a pleated pink dress holding flowers" width="768" height="960" loading="lazy"></li>
+        <li><img src="assets/storefront/moments-ivory-party-dress.webp" alt="Girl in an ivory sequined dress with a ruffled hem" width="768" height="960" loading="lazy"></li>
+        <li><img src="assets/storefront/moments-runway-saree.webp" alt="Woman in a cream and gold saree with a magenta blouse on a runway" width="768" height="960" loading="lazy"></li>
+        <li><img src="assets/storefront/moments-pink-birthday.webp" alt="Child in a bright pink ruffled dress at a birthday celebration" width="768" height="767" loading="lazy"></li>
+        <li><img src="assets/storefront/moments-lavender-beach.webp" alt="Child in a lavender dress sitting on a beach" width="768" height="958" loading="lazy"></li>
+        <li><img src="assets/storefront/moments-lavender-beach.webp" alt="Child in a lavender dress sitting on a beach" width="768" height="958" loading="lazy"></li>
+      </ul>
+    </section>
+
+    <section class="instagram-section" id="instagram" aria-labelledby="instagram-title">
+      <ul class="instagram-grid m-0 grid list-none p-0" role="list">
+        <li><img src="assets/storefront/merry-muse-women.webp" alt="Red striped occasion dress with floral trim" width="1088" height="1344" loading="lazy"></li>
+        <li><img src="assets/storefront/ladies-blue-dress.webp" alt="Pale blue embroidered dress with puff sleeves" width="1050" height="1313" loading="lazy"></li>
+        <li><img src="assets/storefront/collection-kids.webp" alt="Tartan party dress with a white-trimmed collar" width="900" height="1200" loading="lazy"></li>
+        <li><img src="assets/storefront/bespoke-embroidery.webp" alt="Beaded pink embroidery on a bespoke dress" width="760" height="1072" loading="lazy"></li>
+        <li><img src="assets/storefront/grace-in-olive.webp" alt="Olive dress with a pleated skirt" width="640" height="800" loading="lazy"></li>
+        <li><img src="assets/storefront/collection-women.webp" alt="Pink and blue gingham dress" width="900" height="1123" loading="lazy"></li>
+        <li><img src="assets/storefront/merry-muse-georgette.webp" alt="Red and ivory striped georgette dress" width="820" height="1238" loading="lazy"></li>
+        <li><img src="assets/storefront/moments-ivory-portrait.webp" alt="One-shoulder pale gold dress" width="650" height="867" loading="lazy"></li>
+        <li><img src="assets/storefront/bespoke-bodice.webp" alt="Floral beadwork along a tailored neckline" width="1000" height="1408" loading="lazy"></li>
+        <li><img src="assets/storefront/arrival-lilac-ruffle.webp" alt="Lilac party dress with layered ruffles" width="780" height="973" loading="lazy"></li>
+        <li><img src="assets/storefront/merry-muse-pink.webp" alt="Red gingham dress with a matching hair bow" width="640" height="853" loading="lazy"></li>
+        <li><img src="assets/storefront/merry-muse-girls.webp" alt="Green party dress with an oversized bow" width="1120" height="1493" loading="lazy"></li>
+      </ul>
+      <a class="instagram-card text-center" href="https://www.instagram.com/litwindowstore/">
+        <svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>
+        <h2 id="instagram-title" class="m-0 font-display font-normal">Follow us on Instagram</h2>
+        <span>@litwindowstore</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-inner mx-auto grid">
+      <div class="footer-brand">
+        <a class="inline-block" href="#top" aria-label="Lit Window Store home">
+          <img class="brand-mark" src="assets/brand/lit-window-logo-forest.png" alt="" width="950" height="407" loading="lazy">
+        </a>
+      </div>
+      <nav aria-labelledby="footer-links-title">
+        <h2 id="footer-links-title">Quick Links</h2>
+        <ul class="footer-links m-0 list-none p-0" role="list">
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#new-arrivals">New Arrivals</a></li>
+          <li><a href="#personalised-tailoring">Personalised Tailoring</a></li>
+          <li><a href="#moments">Lit Window Moments</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <address class="footer-links">
+          <span data-store-phone></span>
+          <a data-store-email></a>
+        </address>
+        <button class="featured-all footer-appointment" type="button" data-panel="appointment" aria-haspopup="dialog">Request an Appointment</button>
+      </div>
+      <div class="footer-location">
+        <h2>Store Location</h2>
+        <address class="footer-address" data-store-address></address>
+        <iframe class="footer-map" data-store-map title="Map showing the store location" width="360" height="200" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <a class="footer-map-link" data-store-map-link>Open in Google Maps</a>
+      </div>
+    </div>
+    <div class="footer-bottom mx-auto">© Lit Window Store</div>
+  </footer>
+
+  <dialog class="drawer navigation-drawer" id="mobile-navigation" aria-labelledby="navigation-title">
+    <div class="drawer-inner flex min-h-full flex-col">
+      <header class="drawer-header flex items-center justify-between gap-4">
+        <h2 id="navigation-title">Menu</h2>
+        <button class="icon-button" type="button" data-close aria-label="Close navigation"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+      </header>
+      <nav class="mobile-nav flex-1" aria-label="Mobile navigation">
+        <a class="mobile-row" href="#top" data-close>Home</a>
+        <details>
+          <summary class="mobile-row">Women <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg></summary>
+          <div class="mobile-subnav">
+            <button type="button" data-panel="women">Shop women’s wear</button>
+            <button type="button" data-panel="women-custom">Custom tailoring for women</button>
+          </div>
+        </details>
+        <details>
+          <summary class="mobile-row">Kids <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg></summary>
+          <div class="mobile-subnav">
+            <button type="button" data-panel="girls">Girls</button>
+            <button type="button" data-panel="boys">Boys under 10</button>
+            <button type="button" data-panel="kids-custom">Custom tailoring for kids</button>
+          </div>
+        </details>
+        <button class="mobile-row" type="button" data-panel="collection">Collections</button>
+        <button class="mobile-row" type="button" data-panel="custom">Custom tailoring</button>
+      </nav>
+      <a class="drawer-social inline-flex items-center gap-2.5" href="https://www.instagram.com/litwindowstore/">
+        <svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg> @litwindowstore
+      </a>
+    </div>
+  </dialog>
+
+  <dialog class="drawer content-drawer" id="storefront-panel" aria-labelledby="panel-title">
+    <div class="drawer-inner">
+      <header class="drawer-header flex items-center justify-between gap-4">
+        <h2 id="panel-title" tabindex="-1"></h2>
+        <button class="icon-button" type="button" data-close aria-label="Close panel"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+      </header>
+      <div id="panel-content"></div>
+    </div>
+  </dialog>
+
+  <template id="search-content">
+    <label class="block" for="store-search">Search the boutique</label>
+    <input class="search-input mt-2 block w-full" type="search" id="store-search" name="search" placeholder="Try ‘girls’ or ‘custom’…" autocomplete="off">
+    <p class="sr-only" id="search-status" role="status"></p>
+    <ul class="search-results m-0 list-none p-0" id="search-results"></ul>
+  </template>
+
+  <template id="appointment-content">
+    <p class="drawer-copy">Share your contact details and tell us a little about your appointment.</p>
+    <form class="appointment-form" aria-describedby="appointment-help">
+      <div class="appointment-field">
+        <label for="appointment-name">Full name</label>
+        <input id="appointment-name" name="name" type="text" autocomplete="name" maxlength="100" pattern=".*\S.*" required>
+      </div>
+      <div class="appointment-field">
+        <label for="appointment-email">Email address</label>
+        <input id="appointment-email" name="email" type="email" autocomplete="email" spellcheck="false" maxlength="254" required>
+      </div>
+      <div class="appointment-field">
+        <label for="appointment-phone">Phone number <span>(optional)</span></label>
+        <input id="appointment-phone" name="phone" type="tel" autocomplete="tel" maxlength="35">
+      </div>
+      <div class="appointment-field">
+        <label for="appointment-details">Appointment details <span>(optional)</span></label>
+        <textarea id="appointment-details" name="details" rows="4" maxlength="500"></textarea>
+      </div>
+      <p id="appointment-help">Your email app will open with a draft of your request.</p>
+      <button class="featured-all appointment-submit" type="submit">Open Email Draft</button>
+      <p class="appointment-status" role="status"></p>
+    </form>
+  </template>
+</body>
+</html>

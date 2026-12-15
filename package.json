@@ -1,0 +1,13 @@
+{
+  "name": "lit-window-store-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tailwindcss -i ./styles/site.css -o ./styles/storefront.css",
+    "dev": "tailwindcss -i ./styles/site.css -o ./styles/storefront.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.1.18",
+    "tailwindcss": "4.1.18"
+  }
+}
