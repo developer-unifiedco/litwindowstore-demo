@@ -156,6 +156,68 @@ function initCarousel(carousel) {
 
 initCarousel(document.querySelector('[data-carousel]'));
 
+function initCategoryArches(arches) {
+  const defaultArch = arches.querySelector('[data-active]');
+  const hoverLayout = window.matchMedia('(min-width: 960px) and (hover: hover) and (pointer: fine)');
+  let activeArch = defaultArch;
+  let pendingArch;
+  let hoverTimer;
+
+  arches.style.setProperty('--arch-count', arches.children.length);
+  Array.from(arches.children).forEach((arch, index) => arch.style.setProperty('--arch-index', index));
+  arches.setAttribute('data-hover-ready', '');
+
+  function cancelHover() {
+    clearTimeout(hoverTimer);
+    pendingArch = null;
+  }
+
+  function reveal(arch, animate = false) {
+    if (arch === activeArch) return;
+    arches.toggleAttribute('data-animate', animate);
+    activeArch.removeAttribute('data-active');
+    arch.setAttribute('data-active', '');
+    activeArch = arch;
+  }
+
+  arches.addEventListener('pointermove', (event) => {
+    if (!hoverLayout.matches || event.pointerType === 'touch') return;
+    const arch = event.target.closest('li');
+    if (arch && arch === pendingArch) return;
+    cancelHover();
+    if (!arch || arch === activeArch) return;
+
+    pendingArch = arch;
+    hoverTimer = setTimeout(() => {
+      if (arch.matches(':hover')) reveal(arch, true);
+      pendingArch = null;
+    }, 90);
+  });
+
+  arches.addEventListener('pointerdown', cancelHover);
+  arches.addEventListener('pointerleave', () => {
+    cancelHover();
+    const focusedArch = arches.querySelector(':focus-visible')?.closest('li');
+    reveal(focusedArch ?? defaultArch, !focusedArch);
+  });
+
+  arches.addEventListener('focusin', (event) => {
+    cancelHover();
+    if (event.target.matches(':focus-visible')) reveal(event.target.closest('li'));
+  });
+
+  arches.addEventListener('focusout', (event) => {
+    if (!arches.contains(event.relatedTarget) && !arches.matches(':hover')) reveal(defaultArch);
+  });
+
+  hoverLayout.addEventListener('change', () => {
+    cancelHover();
+    arches.removeAttribute('data-animate');
+  });
+}
+
+initCategoryArches(document.querySelector('.category-arches'));
+
 const photos = {
   olive: ['assets/storefront/grace-in-olive.webp', 'Olive dress with puff sleeves', 640, 800],
   blue: ['assets/storefront/ladies-blue-dress.webp', 'Light blue embroidered dress with puff sleeves', 1050, 1313],
@@ -167,6 +229,7 @@ const photos = {
   powderDetail: ['assets/storefront/arrival-powder-tulle-detail.webp', 'Beaded detail on the powder blue tulle dress', 780, 973],
   lilac: ['assets/storefront/arrival-lilac-ruffle.webp', 'Lilac party dress with layers of ruffles', 780, 973],
   lilacDetail: ['assets/storefront/arrival-lilac-ruffle-detail.webp', 'Close-up of the lilac dress ruffles and floral detail', 780, 973],
+  saree: ['assets/storefront/moments-runway-saree.webp', 'Cream and gold saree with a magenta blouse', 768, 960],
 };
 
 const suppliedPrices = { 'colourblock-gingham-dress': 125 };
@@ -225,14 +288,38 @@ const panels = {
   'kids-custom': { title: 'Custom tailoring for kids', custom: true },
   search: { title: 'Search' },
   bag: { title: 'Shopping bag', copy: 'Your bag is empty.', next: ['collection', 'Explore the collection'] },
+  'kids-party-dresses': {
+    title: 'Kids’ Party Dresses', products: girlsProducts,
+  },
+  occasionwear: {
+    title: 'Occasionwear', products: ['rose-occasion-dress', 'ivory-draped-dress', 'striped-georgette-dress', 'grace-in-olive'],
+  },
+  sarees: { title: 'Sarees', photos: [photos.saree], copy: 'Ask the boutique about saree fabrics, colours and blouse options.', custom: true },
+  'office-wear': { title: 'Office Wear', copy: 'Tell us what you’re looking for in a work outfit and ask about styles and custom fit.', custom: true },
+  'casual-wear': { title: 'Casual Wear', products: ['colourblock-gingham-dress'] },
+  'feeding-friendly': { title: 'Feeding-Friendly', copy: 'Ask the boutique about access and closures for a feeding-friendly outfit.', custom: true },
+  'summer-style': { title: 'Summer Style', copy: 'Ask about lightweight fabrics and styles for warm weather.', custom: true },
+  kaftans: { title: 'Kaftans', copy: 'Ask the boutique about kaftan fabrics, lengths and custom fit.', custom: true },
+  'co-ords': { title: 'Co-ords', copy: 'Ask about matching pieces and the options for fit and fabric.', custom: true },
+  fabrics: { title: 'Fabrics', copy: 'Ask which fabrics and colours are available for your outfit.', custom: true },
+  'hair-accessories': { title: 'Embroidered Hair Accessories', copy: 'Ask about embroidered hair accessories to match your outfit.', custom: true },
 };
 
+const categoryAliases = {
+  occasionwear: 'occasion wear',
+  'feeding-friendly': 'nursing breastfeeding',
+  'co-ords': 'coords matching sets',
+};
+const categoryEntries = Array.from(document.querySelectorAll('#collections [data-panel]'), ({ dataset }) => [
+  dataset.panel, [panels[dataset.panel].title, categoryAliases[dataset.panel]].filter(Boolean).join(' '),
+]);
 const searchEntries = [
   ['collection', 'merry muse collection rose red dress green velvet pink occasion party'],
   ['women', 'women lady ladies olive rose dress occasion party'],
   ['girls', 'girl girls child kids children green velvet pink dress occasion party'],
   ['boys', 'boy boys child kids children under 10'],
-  ['custom', 'custom customise customization customisation sizing sizes tailor bespoke'],
+  ['custom', 'custom customised customized outfits customise customize customization customisation sizing sizes tailor bespoke'],
+  ...categoryEntries,
 ];
 
 const disclosures = Array.from(document.querySelectorAll('[data-disclosure]'), (group) => {
@@ -242,6 +329,7 @@ const disclosures = Array.from(document.querySelectorAll('[data-disclosure]'), (
 
 let activeMenu = null;
 let panelOpener = null;
+let mobileDestination = null;
 
 function setDisclosure(next, restoreFocus = false) {
   const previous = activeMenu;
@@ -305,6 +393,7 @@ function buttonForPanel(key, text, className) {
   button.dataset.panel = key;
   button.className = className;
   button.textContent = text;
+  button.setAttribute('aria-haspopup', 'dialog');
   return button;
 }
 
@@ -347,7 +436,6 @@ function initArrivals(grid) {
     const item = document.createElement('li');
     const button = buttonForPanel(key, '', 'featured-product-button');
     button.setAttribute('aria-label', `Quick view: ${product.title}`);
-    button.setAttribute('aria-haspopup', 'dialog');
 
     const media = document.createElement('span');
     media.className = 'featured-product-media';
@@ -431,10 +519,15 @@ function renderSearch() {
   const results = document.querySelector('#search-results');
   const status = document.querySelector('#search-status');
 
+  const normalizeSearch = (text) => text.toLowerCase().replace(/[’']/g, '').replace(/[-‑]/g, ' ').trim();
+
   function filterResults() {
-    const query = input.value.toLowerCase().trim();
+    const query = normalizeSearch(input.value);
     const words = query.split(/\s+/);
-    const matches = searchEntries.filter(([, terms]) => words.every((word) => terms.includes(word)));
+    const matches = searchEntries.filter(([, terms]) => {
+      const searchable = normalizeSearch(terms);
+      return words.every((word) => searchable.includes(word));
+    });
     results.replaceChildren();
     status.textContent = query ? `${matches.length} ${matches.length === 1 ? 'result' : 'results'}` : '';
 
@@ -512,13 +605,18 @@ mobileMenuButton.addEventListener('click', () => {
 
 mobileMenu.addEventListener('close', () => {
   mobileMenuButton.setAttribute('aria-expanded', 'false');
-  if (!contentPanel.open && !desktopQuery.matches) mobileMenuButton.focus();
+  if (mobileDestination) mobileDestination.focus({ preventScroll: true });
+  else if (!contentPanel.open && !desktopQuery.matches) mobileMenuButton.focus();
+  mobileDestination = null;
 });
 
 contentPanel.addEventListener('close', () => {
-  const target = panelOpener?.getClientRects().length ? panelOpener : document.querySelector('.brand');
-  target.focus();
+  if (contentPanel.open || !panelOpener) return;
+  const target = panelOpener.getClientRects().length ? panelOpener : document.querySelector('.brand');
   panelOpener = null;
+  if (document.activeElement === document.body || contentPanel.contains(document.activeElement)) {
+    target.focus();
+  }
 });
 
 desktopQuery.addEventListener('change', (event) => {
@@ -534,7 +632,10 @@ document.addEventListener('click', (event) => {
   if (panelLink) openPanel(panelLink.dataset.panel, panelLink);
 
   const close = event.target.closest('[data-close]');
-  if (close) close.closest('dialog').close();
+  if (close) {
+    if (close.matches('a[href="#collections"]')) mobileDestination = document.querySelector('#collections-title');
+    close.closest('dialog').close();
+  }
 });
 
 for (const dialog of [mobileMenu, contentPanel]) {

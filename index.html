@@ -64,12 +64,13 @@
         <li class="nav-group" data-disclosure>
           <button class="nav-link" type="button" aria-expanded="false" aria-controls="kids-menu">Kids <svg class="icon nav-chevron" aria-hidden="true"><use href="#icon-chevron"/></svg></button>
           <ul class="nav-popover m-0 list-none" id="kids-menu" inert>
+            <li><button type="button" data-panel="kids">Shop kids’ wear</button></li>
             <li><button type="button" data-panel="girls">Girls</button></li>
             <li><button type="button" data-panel="boys">Boys under 10</button></li>
             <li><button type="button" data-panel="kids-custom">Custom tailoring for kids</button></li>
           </ul>
         </li>
-        <li><button class="nav-link" type="button" data-panel="collection" aria-haspopup="dialog">Collections</button></li>
+        <li><a class="nav-link" href="#collections">Collections</a></li>
         <li><button class="nav-link" type="button" data-panel="custom" aria-haspopup="dialog">Custom tailoring</button></li>
       </ul>
     </nav>
@@ -117,6 +118,81 @@
             <button class="hero-button" type="button" data-panel="collection" aria-haspopup="dialog">Explore the Collection</button>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="store-collections" id="collections" aria-labelledby="collections-title">
+      <div class="collections-inner mx-auto">
+        <h2 class="featured-title collections-title m-0 text-center font-display font-normal" id="collections-title" tabindex="-1">Shop by Category</h2>
+        <ul class="category-arches m-0 list-none p-0" role="list">
+          <li>
+            <button class="category-card" type="button" data-panel="kids-party-dresses" aria-haspopup="dialog">
+              <img src="assets/storefront/collection-kids.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+              <span class="category-label">Kids’ Party Dresses</span>
+            </button>
+          </li>
+          <li data-active>
+            <button class="category-card" type="button" data-panel="occasionwear" aria-haspopup="dialog">
+              <img src="assets/storefront/merry-muse-women.webp" alt="" width="1088" height="1344" loading="lazy" decoding="async">
+              <span class="category-label">Occasionwear</span>
+            </button>
+          </li>
+          <li>
+            <button class="category-card" type="button" data-panel="sarees" aria-haspopup="dialog">
+              <img src="assets/storefront/moments-runway-saree.webp" alt="" width="768" height="960" loading="lazy" decoding="async">
+              <span class="category-label">Sarees</span>
+            </button>
+          </li>
+          <li>
+            <button class="category-card" type="button" data-panel="office-wear" aria-haspopup="dialog">
+              <img src="assets/storefront/category-office-wear.webp" alt="" width="640" height="960" loading="lazy" decoding="async">
+              <span class="category-label">Office Wear</span>
+            </button>
+          </li>
+          <li>
+            <button class="category-card" type="button" data-panel="casual-wear" aria-haspopup="dialog">
+              <img src="assets/storefront/collection-women.webp" alt="" width="900" height="1123" loading="lazy" decoding="async">
+              <span class="category-label">Casual Wear</span>
+            </button>
+          </li>
+          <li>
+            <button class="category-card" type="button" data-panel="feeding-friendly" aria-haspopup="dialog">
+              <img src="assets/storefront/category-feeding-friendly.webp" alt="" width="640" height="960" loading="lazy" decoding="async">
+              <span class="category-label">Feeding-Friendly</span>
+            </button>
+          </li>
+          <li>
+            <button class="category-card" type="button" data-panel="summer-style" aria-haspopup="dialog">
+              <img src="assets/storefront/ladies-blue-dress.webp" alt="" width="1050" height="1313" loading="lazy" decoding="async">
+              <span class="category-label">Summer Style</span>
+            </button>
+          </li>
+          <li>
+            <button class="category-card" type="button" data-panel="kaftans" aria-haspopup="dialog">
+              <img src="assets/storefront/category-kaftans.webp" alt="" width="640" height="960" loading="lazy" decoding="async">
+              <span class="category-label">Kaftans</span>
+            </button>
+          </li>
+          <li>
+            <button class="category-card" type="button" data-panel="co-ords" aria-haspopup="dialog">
+              <img src="assets/storefront/category-co-ords.webp" alt="" width="640" height="960" loading="lazy" decoding="async">
+              <span class="category-label">Co-ords</span>
+            </button>
+          </li>
+          <li>
+            <button class="category-card" type="button" data-panel="fabrics" aria-haspopup="dialog">
+              <img src="assets/storefront/category-fabrics.webp" alt="" width="640" height="960" loading="lazy" decoding="async">
+              <span class="category-label">Fabrics</span>
+            </button>
+          </li>
+          <li>
+            <button class="category-card" type="button" data-panel="hair-accessories" aria-haspopup="dialog">
+              <img src="assets/storefront/category-hair-accessories.webp" alt="" width="640" height="960" loading="lazy" decoding="async">
+              <span class="category-label">Embroidered Hair Accessories</span>
+            </button>
+          </li>
+        </ul>
+        <p class="category-note">Some category images are for inspiration.</p>
       </div>
     </section>
 
@@ -169,58 +245,6 @@
               <span class="featured-product-name">Gingham Party Dress</span>
               <span class="product-price" data-price-for="gingham-party-dress"></span>
             </button>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="ladies-collection mx-auto grid" id="explore-ladies-wear" aria-labelledby="ladies-title">
-      <div class="photo-promo ladies-promo">
-        <img class="photo-promo-image" src="assets/storefront/ladies-blue-dress.webp" alt="Woman wearing a light blue embroidered dress with puff sleeves" width="1050" height="1313" loading="lazy">
-        <div class="photo-promo-content text-center">
-          <h2 class="photo-promo-title m-0 font-display font-normal" id="ladies-title">Explore Ladies’ Wear</h2>
-          <p class="photo-promo-copy">Dresses for everyday plans and special occasions.</p>
-          <button class="hero-button" type="button" data-panel="women" aria-haspopup="dialog">Shop Ladies’ Wear</button>
-        </div>
-      </div>
-
-      <div class="photo-promo ladies-promo">
-        <img class="photo-promo-image ladies-photo-olive" src="assets/storefront/ladies-grace-in-olive.webp" alt="Woman wearing Grace in Olive, an embroidered olive dress" width="1050" height="1313" loading="lazy">
-        <div class="photo-promo-content text-center">
-          <h3 class="photo-promo-title m-0 font-display font-normal">Bespoke Tailoring</h3>
-          <p class="photo-promo-copy">Choose the fabric, details and fit with our boutique.</p>
-          <button class="hero-button" type="button" data-panel="women-custom" aria-haspopup="dialog">Request Customisation</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="store-collections" id="collections" aria-labelledby="collections-title">
-      <div class="collections-inner mx-auto">
-        <h2 class="featured-title collections-title m-0 text-center font-display font-normal" id="collections-title">Collections</h2>
-        <ul class="collections-grid m-0 grid list-none p-0">
-          <li class="photo-promo collection-card">
-            <img class="photo-promo-image" src="assets/storefront/collection-women.webp" alt="" width="900" height="1123" loading="lazy">
-            <div class="photo-promo-content text-center">
-              <h3 class="photo-promo-title m-0 font-display font-normal">Women’s Wear</h3>
-              <p class="photo-promo-copy">Ready-made and custom-fit dresses.</p>
-              <button class="hero-button" type="button" data-panel="women" aria-haspopup="dialog">Shop Women</button>
-            </div>
-          </li>
-          <li class="photo-promo collection-card">
-            <img class="photo-promo-image" src="assets/storefront/collection-kids.webp" alt="" width="900" height="1200" loading="lazy">
-            <div class="photo-promo-content text-center">
-              <h3 class="photo-promo-title m-0 font-display font-normal">Kids’ Wear</h3>
-              <p class="photo-promo-copy">Party dresses and occasionwear.</p>
-              <button class="hero-button" type="button" data-panel="kids" aria-haspopup="dialog">Shop Kids</button>
-            </div>
-          </li>
-          <li class="photo-promo collection-card">
-            <img class="photo-promo-image" src="assets/storefront/collection-boys.webp" alt="" width="900" height="1125" loading="lazy">
-            <div class="photo-promo-content text-center">
-              <h3 class="photo-promo-title m-0 font-display font-normal">Boys’ Wear</h3>
-              <p class="photo-promo-copy">Bespoke outfits for boys under 10.</p>
-              <button class="hero-button" type="button" data-panel="boys" aria-haspopup="dialog">Explore Boys’ Wear</button>
-            </div>
           </li>
         </ul>
       </div>
@@ -323,12 +347,33 @@
     </section>
 
     <section class="photo-promo tailoring-promo" id="personalised-tailoring" aria-labelledby="tailoring-title">
-      <img class="photo-promo-image" src="assets/storefront/bespoke-sleeve.webp" alt="Close-up of floral embroidery and beadwork on a tailored garment" width="760" height="1354" loading="lazy">
+      <img class="photo-promo-image" src="assets/storefront/bespoke-sleeve.webp" alt="" width="760" height="1354" loading="lazy">
       <div class="photo-promo-content text-center">
-        <p class="tailoring-kicker">Made for you by Knatchbull</p>
-        <h2 class="photo-promo-title m-0 font-display font-normal" id="tailoring-title">Where Your Vision Becomes Reality</h2>
-        <p class="photo-promo-copy">Welcome to the pinnacle of bespoke, made-to-measure women's tailoring on Savile Row. At Knatchbull, we offer an unparalleled tailoring experience that transforms your wildest sartorial dreams into exquisite reality.</p>
+        <h2 class="photo-promo-title m-0 font-display font-normal" id="tailoring-title">Customised Outfits</h2>
+        <p class="photo-promo-copy">Choose the fabric, details and fit for an outfit made to your measurements.</p>
         <button class="hero-button" type="button" data-panel="appointment" aria-haspopup="dialog">Request an Appointment</button>
+      </div>
+    </section>
+
+    <section class="customisation-guide" id="how-to-customise" aria-labelledby="customisation-title">
+      <div class="collections-inner mx-auto">
+        <h2 class="featured-title collections-title m-0 text-center font-display font-normal" id="customisation-title" tabindex="-1">How to Customise</h2>
+        <ol class="customisation-steps m-0">
+          <li><h3>Share your idea</h3><p>Tell us what you’re dressing for, when you need it and which styles you like.</p></li>
+          <li><h3>Choose your details</h3><p>Discuss the fabrics, colours and finishing touches with the boutique.</p></li>
+          <li><h3>Confirm your fit</h3><p>Share your measurements and confirm the design with the boutique.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="store-about" id="about" aria-labelledby="about-title">
+      <div class="about-inner collections-inner mx-auto">
+        <img src="assets/storefront/ladies-grace-in-olive.webp" alt="Grace in Olive, a pleated olive dress with puff sleeves" width="1050" height="1313" loading="lazy">
+        <div>
+          <h2 class="featured-title m-0 font-display font-normal" id="about-title">About Lit Window Store</h2>
+          <p>Lit Window Store is a boutique in Sharjah offering ready-made dresses and custom tailoring for women and children. Browse everyday styles and party dresses, or work with the boutique to choose the fabric, details and fit for your own outfit.</p>
+          <a class="featured-all" href="#footer">Find the Boutique</a>
+        </div>
       </div>
     </section>
 
@@ -383,7 +428,9 @@
         <ul class="footer-links m-0 list-none p-0" role="list">
           <li><a href="#collections">Collections</a></li>
           <li><a href="#new-arrivals">New Arrivals</a></li>
-          <li><a href="#personalised-tailoring">Personalised Tailoring</a></li>
+          <li><a href="#personalised-tailoring">Customised Outfits</a></li>
+          <li><a href="#how-to-customise">How to Customise</a></li>
+          <li><a href="#about">About Lit Window Store</a></li>
           <li><a href="#moments">Lit Window Moments</a></li>
         </ul>
       </nav>
@@ -423,12 +470,13 @@
         <details>
           <summary class="mobile-row">Kids <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg></summary>
           <div class="mobile-subnav">
+            <button type="button" data-panel="kids">Shop kids’ wear</button>
             <button type="button" data-panel="girls">Girls</button>
             <button type="button" data-panel="boys">Boys under 10</button>
             <button type="button" data-panel="kids-custom">Custom tailoring for kids</button>
           </div>
         </details>
-        <button class="mobile-row" type="button" data-panel="collection">Collections</button>
+        <a class="mobile-row" href="#collections" data-close>Collections</a>
         <button class="mobile-row" type="button" data-panel="custom">Custom tailoring</button>
       </nav>
       <a class="drawer-social inline-flex items-center gap-2.5" href="https://www.instagram.com/litwindowstore/">
@@ -449,7 +497,7 @@
 
   <template id="search-content">
     <label class="block" for="store-search">Search the boutique</label>
-    <input class="search-input mt-2 block w-full" type="search" id="store-search" name="search" placeholder="Try ‘girls’ or ‘custom’…" autocomplete="off">
+    <input class="search-input mt-2 block w-full" type="search" id="store-search" name="search" placeholder="Try ‘sarees’ or ‘custom’…" autocomplete="off">
     <p class="sr-only" id="search-status" role="status"></p>
     <ul class="search-results m-0 list-none p-0" id="search-results"></ul>
   </template>
